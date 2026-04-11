@@ -64,3 +64,29 @@ group :test do
   gem "capybara"
   gem "selenium-webdriver"
 end
+
+
+# Auth
+gem "dry-validation"
+gem "dry-monads"        # Result objects (Success/Failure)
+gem "jwt"
+gem "bcrypt"
+
+# Serialization
+gem "blueprinter"
+
+# Real-time
+gem "redis", "~> 5.0"
+gem "sidekiq", "~> 7.0"
+
+# Performance
+gem "rack-attack"       # Rate limiting
+gem "redis-rails"
+
+# Dev/Test
+group :development, :test do
+  gem "rspec-rails"
+  gem "factory_bot_rails"
+  gem "faker"
+  gem "shoulda-matchers"
+end
