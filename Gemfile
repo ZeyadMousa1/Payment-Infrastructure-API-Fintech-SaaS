@@ -77,7 +77,7 @@ gem "blueprinter"
 
 # Real-time
 gem "redis", "~> 5.0"
-gem "sidekiq", "~> 7.0"
+gem "sidekiq", "~> 8.1"
 
 # Performance
 gem "rack-attack"       # Rate limiting
